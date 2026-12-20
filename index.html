@@ -126,8 +126,8 @@ footer .brand{gap:10px}
   .contact ul{font-size:18px}
   .legal summary{font-size:17px}
   main{padding-bottom:110px}
-  .callbar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}
-  .callbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;background:var(--bg);color:var(--accent);font-weight:700;font-size:18px;text-decoration:none}
+  .callbar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1px;background:var(--line);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}
+  .callbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;background:var(--bg);color:var(--accent);font-weight:700;font-size:17px;text-decoration:none}
   .callbar a.primary{background:var(--accent);color:var(--on-accent)}
   footer .wrap{padding-bottom:24px;flex-direction:column;text-align:center}
   footer .brand{flex-direction:column;gap:6px}
@@ -136,6 +136,7 @@ footer .brand{gap:10px}
 .encart figure.ico{width:72px;height:72px;margin:0;border-radius:50%;background:var(--accent);color:var(--on-accent);display:flex;align-items:center;justify-content:center;border:3px solid var(--gold)}
 .encart figure.ico svg{width:38px;height:38px}
 .encart.has-figure{grid-template-columns:84px minmax(0,1fr)}
+@media (min-width:641px){.contacts{grid-template-columns:repeat(3,1fr)}.contacts a.primary{grid-column:1/-1;align-items:center;text-align:center;font-size:22px;min-height:76px}.contacts a small{font-size:15px}}
 </style>
 </head>
 <body>
@@ -324,6 +325,7 @@ footer .brand{gap:10px}
         <p><strong>TVA</strong> — prestations de soins exonérées de TVA en application de l'article 261, 4, 1° du code général des impôts.</p>
         <p><strong>Assurance responsabilité civile professionnelle</strong> — MACSF assurances, société d'assurances mutuelle régie par le code des assurances — siège social : cours du Triangle, 10 rue de Valmy, 92800 Puteaux. Couverture territoriale : France métropolitaine et départements d'outre-mer.</p>
         <p><strong>Hébergement</strong> — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis — <a href="https://pages.github.com" target="_blank" rel="noopener">pages.github.com</a></p>
+        <p><strong>Mise à jour</strong> — dernière mise à jour du site : 20 décembre 2026.</p>
         <p><strong>Propriété intellectuelle</strong> — les textes et éléments graphiques de ce site sont la propriété de M. Florian Giuliani, éditeur du site. Toute reproduction, même partielle, est soumise à autorisation écrite.</p>
       </div>
     </details>
@@ -348,11 +350,13 @@ footer .brand{gap:10px}
 <footer>
   <div class="wrap">
     <div class="brand"><svg width="24" height="24" viewBox="0 0 100 100" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18,46 50,16 82,46" stroke="var(--accent)"/><path d="M36,54 V84 H66" stroke="var(--gold)"/></svg><span style="border:0;padding:0;letter-spacing:0;text-transform:none;font-weight:400;font-size:15px">Cabinet infirmier Roy, Giuliani &amp; Parrot — Ligré</span></div>
+    <span>Mis à jour le 20 décembre 2026</span>
     <a href="#contenu">Haut de page</a>
   </div>
 </footer>
 <nav class="callbar" aria-label="Appeler le cabinet">
-  <a class="primary" href="tel:+33632225134">Appeler</a>
+  <a class="primary" href="https://www.doctolib.fr/cabinet-infirmier/ligre/cabinet-infirmier-florian-giuliani-charlotte-parrot-et-audrey-roy" target="_blank" rel="noopener">Rendez-vous</a>
+  <a href="tel:+33632225134">Appeler</a>
   <a href="sms:+33632225134">SMS</a>
 </nav>
 </body>
