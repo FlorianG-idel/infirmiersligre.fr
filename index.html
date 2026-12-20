@@ -138,11 +138,28 @@ footer .brand{gap:10px}
 .encart.has-figure{grid-template-columns:84px minmax(0,1fr)}
 @media (min-width:641px){.contacts{grid-template-columns:repeat(3,1fr)}.contacts a.primary{grid-column:1/-1;align-items:center;text-align:center;font-size:22px;min-height:76px}.contacts a small{font-size:15px}}
 .contacts a.doctolib{background:#0596DE;border-color:#0596DE;color:#fff}.contacts a.doctolib:hover{background:#0482c0;opacity:1}.contacts a.doctolib small{color:#fff}.contacts a.doctolib{gap:6px}.contacts a.doctolib span{font-size:19px;font-weight:700}.contacts a.doctolib img{height:28px;width:auto;align-self:center}
+.noel{display:none}
+html.fetes .noel{display:block}
+html.fetes .voeux{display:flex}
+.voeux{align-items:center;gap:14px;max-width:640px;padding:14px 18px;border:2px solid var(--gold);border-radius:10px;background:var(--surface);font-size:16px;line-height:1.5;color:var(--ink)}
+.voeux strong{font-size:18px;color:var(--accent)}
+.deco{width:44px;height:auto;flex:none}
+.voeux .deco:last-child{width:28px}
+.fete-pied{display:none;text-align:center;padding:20px 0 0}
+html.fetes .fete-pied{display:flex;justify-content:center;align-items:flex-end;gap:14px}
+.fete-pied .deco{width:36px}
+.neige{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:4}
+.neige i{position:absolute;top:-24px;font-style:normal;color:#9fb6d8;opacity:.55;animation:chute linear infinite}
+@keyframes chute{to{transform:translateY(105vh) translateX(30px) rotate(200deg)}}
+@media (prefers-color-scheme:dark){.neige i{color:#fff;opacity:.5}}
+@media (prefers-reduced-motion:reduce){.neige{display:none!important}}
+@media print{.neige{display:none!important}}
 </style>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
 
+<div class="noel neige" aria-hidden="true"><i style="left:3%;animation-duration:11s;animation-delay:-2s;font-size:14px">❄</i><i style="left:9%;animation-duration:15s;animation-delay:-7s;font-size:10px">❄</i><i style="left:15%;animation-duration:12s;animation-delay:-4s;font-size:16px">❄</i><i style="left:22%;animation-duration:17s;animation-delay:-9s;font-size:11px">❄</i><i style="left:28%;animation-duration:13s;animation-delay:-1s;font-size:13px">❄</i><i style="left:34%;animation-duration:16s;animation-delay:-6s;font-size:9px">❄</i><i style="left:41%;animation-duration:12s;animation-delay:-10s;font-size:15px">❄</i><i style="left:47%;animation-duration:18s;animation-delay:-3s;font-size:10px">❄</i><i style="left:53%;animation-duration:14s;animation-delay:-8s;font-size:14px">❄</i><i style="left:58%;animation-duration:11s;animation-delay:-5s;font-size:12px">❄</i><i style="left:64%;animation-duration:17s;animation-delay:-0s;font-size:9px">❄</i><i style="left:70%;animation-duration:13s;animation-delay:-11s;font-size:16px">❄</i><i style="left:76%;animation-duration:15s;animation-delay:-2s;font-size:11px">❄</i><i style="left:81%;animation-duration:12s;animation-delay:-7s;font-size:13px">❄</i><i style="left:87%;animation-duration:16s;animation-delay:-4s;font-size:10px">❄</i><i style="left:93%;animation-duration:14s;animation-delay:-9s;font-size:15px">❄</i><i style="left:97%;animation-duration:18s;animation-delay:-6s;font-size:12px">❄</i><i style="left:12%;animation-duration:19s;animation-delay:-13s;font-size:9px">❄</i><i style="left:37%;animation-duration:20s;animation-delay:-12s;font-size:12px">❄</i><i style="left:60%;animation-duration:19s;animation-delay:-14s;font-size:10px">❄</i><i style="left:84%;animation-duration:20s;animation-delay:-15s;font-size:14px">❄</i></div>
 <header>
   <div class="wrap">
     <div class="brand">
@@ -154,6 +171,7 @@ footer .brand{gap:10px}
       <p class="lead">Soins infirmiers à domicile, sur prescription médicale, à Ligré et dans les communes environnantes.</p>
       <address>18 rue Saint-Martin, 37500 Ligré (Indre-et-Loire)</address>
     </div>
+    <p class="noel voeux" role="note"><svg class="deco" viewBox="0 0 64 80" aria-hidden="true"><path d="M32 4l6 9-3 0 8 12-5 0 10 14-6 0 12 17H10l12-17h-6l10-14h-5l8-12h-3z" fill="#2f6b4f"/><rect x="28" y="60" width="8" height="12" fill="#7a5230"/><path d="M32 0l2 4h4l-3 3 1 4-4-2-4 2 1-4-3-3h4z" fill="#c9975a"/><circle cx="24" cy="38" r="2.4" fill="#c9975a"/><circle cx="38" cy="30" r="2.4" fill="#fff"/><circle cx="32" cy="50" r="2.4" fill="#c9975a"/><circle cx="20" cy="54" r="2.4" fill="#fff"/><circle cx="44" cy="52" r="2.4" fill="#fff"/></svg><span><strong>Joyeuses fêtes de fin d'année !</strong><br>Audrey, Charlotte et Florian vous souhaitent de belles fêtes et une très bonne année 2027. Le cabinet reste joignable tous les jours, y compris les 25 décembre et 1<sup>er</sup> janvier.</span><svg class="deco" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l3 7 7 .8-5.3 4.8 1.6 7.4L12 17.3 5.7 21l1.6-7.4L2 8.8 9 8z" fill="#c9975a"/></svg></p>
     <nav class="contacts" aria-label="Nous joindre">
       <a class="primary doctolib" href="https://www.doctolib.fr/cabinet-infirmier/ligre/cabinet-infirmier-florian-giuliani-charlotte-parrot-et-audrey-roy" target="_blank" rel="noopener"><img src="https://www.doctolib.fr/external_button/doctolib-white-transparent.png" alt="Doctolib" height="26"><span>Prenez rendez-vous pour vos soins à domicile</span></a>
       <a href="tel:+33632225134">Appeler<small>06 32 22 51 34</small></a>
@@ -349,6 +367,8 @@ footer .brand{gap:10px}
 </main>
 
 <footer>
+<div class="noel fete-pied" aria-hidden="true"><svg class="deco" viewBox="0 0 64 80" aria-hidden="true"><path d="M32 4l6 9-3 0 8 12-5 0 10 14-6 0 12 17H10l12-17h-6l10-14h-5l8-12h-3z" fill="#2f6b4f"/><rect x="28" y="60" width="8" height="12" fill="#7a5230"/><path d="M32 0l2 4h4l-3 3 1 4-4-2-4 2 1-4-3-3h4z" fill="#c9975a"/><circle cx="24" cy="38" r="2.4" fill="#c9975a"/><circle cx="38" cy="30" r="2.4" fill="#fff"/><circle cx="32" cy="50" r="2.4" fill="#c9975a"/><circle cx="20" cy="54" r="2.4" fill="#fff"/><circle cx="44" cy="52" r="2.4" fill="#fff"/></svg><svg class="deco" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="26" width="48" height="32" rx="3" fill="#2b4670"/><rect x="6" y="18" width="52" height="12" rx="3" fill="#3a5a8d"/><rect x="28" y="18" width="8" height="40" fill="#c9975a"/><path d="M32 18c-4-12-18-10-14-2 2 3 9 2 14 2zM32 18c4-12 18-10 14-2-2 3-9 2-14 2z" fill="none" stroke="#c9975a" stroke-width="3" stroke-linejoin="round"/></svg><svg class="deco" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l3 7 7 .8-5.3 4.8 1.6 7.4L12 17.3 5.7 21l1.6-7.4L2 8.8 9 8z" fill="#c9975a"/></svg><svg class="deco" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="26" width="48" height="32" rx="3" fill="#2b4670"/><rect x="6" y="18" width="52" height="12" rx="3" fill="#3a5a8d"/><rect x="28" y="18" width="8" height="40" fill="#c9975a"/><path d="M32 18c-4-12-18-10-14-2 2 3 9 2 14 2zM32 18c4-12 18-10 14-2-2 3-9 2-14 2z" fill="none" stroke="#c9975a" stroke-width="3" stroke-linejoin="round"/></svg><svg class="deco" viewBox="0 0 64 80" aria-hidden="true"><path d="M32 4l6 9-3 0 8 12-5 0 10 14-6 0 12 17H10l12-17h-6l10-14h-5l8-12h-3z" fill="#2f6b4f"/><rect x="28" y="60" width="8" height="12" fill="#7a5230"/><path d="M32 0l2 4h4l-3 3 1 4-4-2-4 2 1-4-3-3h4z" fill="#c9975a"/><circle cx="24" cy="38" r="2.4" fill="#c9975a"/><circle cx="38" cy="30" r="2.4" fill="#fff"/><circle cx="32" cy="50" r="2.4" fill="#c9975a"/><circle cx="20" cy="54" r="2.4" fill="#fff"/><circle cx="44" cy="52" r="2.4" fill="#fff"/></svg></div>
+
   <div class="wrap">
     <div class="brand"><svg width="24" height="24" viewBox="0 0 100 100" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18,46 50,16 82,46" stroke="var(--accent)"/><path d="M36,54 V84 H66" stroke="var(--gold)"/></svg><span style="border:0;padding:0;letter-spacing:0;text-transform:none;font-weight:400;font-size:15px">Cabinet infirmier Roy, Giuliani &amp; Parrot — Ligré</span></div>
     <span>Mis à jour le 20 décembre 2026</span>
@@ -360,5 +380,6 @@ footer .brand{gap:10px}
   <a href="tel:+33632225134">Appeler</a>
   <a href="sms:+33632225134">SMS</a>
 </nav>
+<script>(function(){var d=new Date(),y=d.getFullYear(),a=new Date(y,11,15),b=new Date(y+1,0,6);var m=d.getMonth();if(d>=a&&d<=b||(m===0&&d.getDate()<=5)||(m===11&&d.getDate()>=15)){document.documentElement.className+=" fetes"}})();</script>
 </body>
 </html>
